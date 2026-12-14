@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ishant Gupta | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Ishant Gupta, a B.Tech CSE (AI) student. Sections cover education, experience, projects, certificates, achievements, CodeChef and LeetCode profiles, and skills. Dark, glowing design with an animated neural network hero. Similar to a developer portfolio or resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;
+--bg:#0b0e26;--bg2:#12163a;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.11);--tx:#eceeff;--mut:#a3a8d0;--a:#8b6cff;--b:#2de2c8;--c:#ff9470;--nav:rgba(11,14,38,.82)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--bg:#f6f5ff;--bg2:#ebe9ff;--card:#fff;--line:rgba(40,30,110,.13);--tx:#16163a;--mut:#555a85;--a:#5b3df5;--b:#0a8f7c;--c:#d94f26;--nav:rgba(246,245,255,.88)}}
+:root[data-theme="light"]{color-scheme:light;--bg:#f6f5ff;--bg2:#ebe9ff;--card:#fff;--line:rgba(40,30,110,.13);--tx:#16163a;--mut:#555a85;--a:#5b3df5;--b:#0a8f7c;--c:#d94f26;--nav:rgba(246,245,255,.88)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:10}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:fixed;top:0;left:0;right:0;z-index:11;padding-top:env(safe-area-inset-top,0px);background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{font:800 22px "Bricolage Grotesque",sans-serif;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand i{font-style:normal;display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--a),var(--b));color:#0b0e26;font-size:15px}
+.links{display:flex;gap:4px}
+.links a{padding:7px 13px;border-radius:99px;color:var(--mut);font-weight:500;font-size:15px;transition:.2s}
+.links a:hover,.links a.on{color:var(--tx);background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.icon{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer;font-size:17px}
+#menu{display:none}
+section{padding:96px 0 8px}
+.head{margin-bottom:38px}
+.head h2{font-size:clamp(32px,5vw,48px);font-weight:800}
+.head p{color:var(--mut);margin:10px 0 0;max-width:56ch}
+.head h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:16px;background:linear-gradient(90deg,var(--a),var(--b))}
+#home{position:relative;min-height:100svh;padding:120px 0 70px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(900px 500px at 78% 8%,color-mix(in srgb,var(--a) 28%,transparent),transparent 70%),radial-gradient(700px 420px at 8% 92%,color-mix(in srgb,var(--b) 20%,transparent),transparent 70%)}
+#net{position:absolute;inset:0;width:100%;height:100%}
+#home .wrap{position:relative;z-index:1}
+.hi{display:inline-flex;gap:9px;align-items:center;padding:7px 15px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mut);font-size:14px}
+.hi b{width:9px;height:9px;border-radius:50%;background:var(--b);box-shadow:0 0 0 4px color-mix(in srgb,var(--b) 25%,transparent)}
+h1{font-size:clamp(46px,9.5vw,112px);font-weight:800;letter-spacing:-.03em;margin:22px 0 14px;background:linear-gradient(100deg,var(--tx) 30%,var(--a) 70%,var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:700 clamp(20px,3.2vw,30px) "Bricolage Grotesque",sans-serif;min-height:1.4em}
+.role span{color:var(--b)}
+.role::after{content:"";display:inline-block;width:3px;height:1em;background:var(--c);margin-left:5px;vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{max-width:56ch;color:var(--mut);font-size:18px;margin:18px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:13px 24px;border-radius:14px;font-weight:700;border:1px solid var(--line);transition:.2s;display:inline-block}
+.btn.p{background:linear-gradient(120deg,var(--a),var(--b));color:#0b0e26;border:0}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px -10px var(--a)}
+.soc{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;color:var(--mut);font-size:15px}
+.soc a{border-bottom:1px solid var(--line);padding-bottom:2px}.soc a:hover{color:var(--b);border-color:var(--b)}
+.tl{position:relative;padding-left:30px;display:grid;gap:18px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--a),var(--b),transparent)}
+.item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:.25s}
+.item:hover{border-color:var(--a)}
+.item::before{content:"";position:absolute;left:-30px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--b)}
+.item h3{font-size:21px}.item .sub{color:var(--b);font-weight:700;margin:4px 0 8px}.item p{margin:0;color:var(--mut)}
+.item ul{margin:8px 0 0;padding-left:18px;color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 11px;border-radius:99px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c);margin-bottom:8px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:.25s}
+.card:hover{border-color:var(--b);transform:translateY(-4px)}
+.card h3{font-size:22px}.card p{margin:0;color:var(--mut);flex:1}
+.pr{border-radius:22px 22px 22px 6px;position:relative;overflow:hidden}
+.pr::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(color-mix(in srgb,var(--a) 40%,transparent),transparent 70%)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 13px;border-radius:10px;font-size:14px;font-weight:500;background:color-mix(in srgb,var(--a) 14%,transparent);border:1px solid color-mix(in srgb,var(--a) 30%,transparent)}
+.go{font-weight:700;color:var(--b)}.go:hover{text-decoration:underline}
+.certs{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.cg{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.cg h3{font-size:19px;margin-bottom:14px;color:var(--b)}
+.cg li{list-style:none;padding:9px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.cg li:first-child{border:0}.cg ul{margin:0;padding:0}.cg li small{color:var(--mut);white-space:nowrap}
+.stats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-bottom:26px}
+.stat{padding:22px 18px;border-radius:20px;background:linear-gradient(160deg,color-mix(in srgb,var(--a) 20%,transparent),var(--card));border:1px solid var(--line)}
+.stat b{display:block;font:800 clamp(34px,5vw,46px) "Bricolage Grotesque",sans-serif}
+.stat span{color:var(--mut);font-size:14px;line-height:1.45;display:block;margin-top:6px}.stat em{display:block;font-style:normal;color:var(--tx);font-weight:700;font-size:16px}
+.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.skills h3{font-size:18px;margin:0 0 12px}.sk{margin-bottom:22px}
+.soft{font-size:34px}
+.cchead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:0 0 22px;padding:24px 26px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(120deg,color-mix(in srgb,var(--a) 24%,transparent),color-mix(in srgb,var(--b) 16%,transparent))}
+.cchead h3{font-size:clamp(28px,4vw,38px)}.cchead p{margin:4px 0 0;color:var(--mut)}
+.sub-h{font-size:clamp(24px,3.4vw,30px);margin:46px 0 18px}
+.ev small{color:var(--b);font-weight:700;font-size:14px}
+.medal{align-self:flex-start;font-size:13px;font-weight:800;padding:4px 12px;border-radius:99px;background:linear-gradient(120deg,#ffd36b,#ff9470);color:#2a1700}
+footer{margin-top:100px;padding:60px 0 40px;text-align:center;border-top:1px solid var(--line);background:linear-gradient(transparent,var(--bg2))}
+footer h2{font-size:clamp(28px,5vw,44px);font-weight:800}
+footer p{color:var(--mut);margin:12px auto 26px;max-width:46ch}
+footer small{display:block;margin-top:34px;color:var(--mut)}
+@media (max-width:860px){
+#menu{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 22px 18px;border-bottom:1px solid var(--line)}
+.links.open{display:flex}.links a{padding:12px 14px}
+.cg li{flex-direction:column;gap:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.role::after{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#home"><i>IG</i>Ishant</a>
+<div class="links" id="links">
+<a href="#home">Home</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#achievements">Achievements</a><a href="#skills">Skills</a>
+</div>
+<button class="icon" id="theme" aria-label="Switch light or dark theme">◐</button>
+<button class="icon" id="menu" aria-label="Open menu">☰</button>
+</div></nav>
+
+<header id="home"><canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<span class="hi"><b></b>Open to internships and entry-level roles</span>
+<h1>Ishant Gupta</h1>
+<div class="role"><span id="typed"></span></div>
+<p class="lead">B.Tech CSE (AI) student from Ghaziabad. I build responsive websites and small AI tools, and I solve problems on CodeChef and LeetCode every day.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="https://ishantgupta324.github.io/Professional_Curriculum_Vitae/" target="_blank" rel="noopener">Curriculum Vitae</a><a class="btn" href="mailto:ishantgupta2323@gmail.com">Email me</a></div>
+<div class="soc"><a href="https://github.com/Ishantgupta324" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/ishantgupta2008" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.codechef.com/users/ishantgupta162" target="_blank" rel="noopener">CodeChef</a><a href="https://leetcode.com/u/Ishant_Gupta_2008/" target="_blank" rel="noopener">LeetCode</a></div>
+</div></header>
+
+<main class="wrap">
+<section id="education"><div class="head"><h2>Education</h2><p>Where I study, and how it is going.</p></div>
+<div class="tl">
+<div class="item"><span class="tag">Pursuing</span><h3>B.Tech CSE (Artificial Intelligence)</h3><div class="sub">ABES Institute of Technology (ABESIT), 3rd semester</div><p>SGPA 8.55 in 1st semester and 8.77 in 2nd semester.</p></div>
+<div class="item"><h3>Class XII</h3><div class="sub">Smt. Ganga Devi Inter College</div><p>85.2%</p></div>
+<div class="item"><h3>Class X</h3><div class="sub">Pt. Vrishbhanu Gaur Vidya Mandir</div><p>88.33%</p></div>
+</div></section>
+
+<section id="experience"><div class="head"><h2>Experience</h2><p>Internships and courses where I learned by building.</p></div>
+<div class="tl">
+<div class="item"><span class="tag">Latest</span><h3>AI/ML Intern</h3><div class="sub">Inamigos, 1 month</div><p>Hands-on internship focused on Artificial Intelligence and Machine Learning.</p></div>
+<div class="item"><h3>Intern: Development and Deployment of Responsive Website</h3><div class="sub">ABES Institute of Technology (ABESIT)</div><ul><li>Built many simple, responsive websites with HTML, CSS, JavaScript and Bootstrap.</li><li>Used GitHub for version control, including push and pull.</li></ul></div>
+<div class="item"><h3>Diploma in Computer Application &amp; Accounting (DCAA)</h3><div class="sub">KCE Institute, 6 months</div><ul><li>Learned Microsoft Excel, Office and PowerPoint presentations.</li><li>Learned Notepad, WordPad and Paint, with Hindi and English typing.</li></ul></div>
+</div></section>
+
+<section id="projects"><div class="head"><h2>Projects</h2><p>Things I built. Every card links to its code on GitHub.</p></div>
+<div class="grid">
+<div class="card pr"><h3>Invyra</h3><div class="chips"><span class="chip">AI</span><span class="chip">Investment</span></div><p>An AI investment system that explores how AI concepts can solve investment-related problems.</p><a class="go" href="https://github.com/Ishantgupta324/INVYRA" target="_blank" rel="noopener">View on GitHub →</a></div>
+<div class="card pr"><h3>E_Vastraaa</h3><div class="chips"><span class="chip">E-commerce</span><span class="chip">Web</span></div><p>An e-commerce website project, built to practise real online-store pages and flow.</p><a class="go" href="https://github.com/Ishantgupta324/E_Vastraaa" target="_blank" rel="noopener">View on GitHub →</a></div>
+<div class="card pr"><h3>QR Code Generator</h3><div class="chips"><span class="chip">Utility</span><span class="chip">Programming</span></div><p>A utility that turns any text or link into a QR code, built with core programming concepts.</p><a class="go" href="https://github.com/Ishantgupta324/QR_Code-Generator" target="_blank" rel="noopener">View on GitHub →</a></div>
+<div class="card pr"><h3>PDF Merger</h3><div class="chips"><span class="chip">Utility</span><span class="chip">File handling</span></div><p>A tool that combines multiple PDF documents into a single file.</p><a class="go" href="https://github.com/Ishantgupta324/PDF-Merger" target="_blank" rel="noopener">View on GitHub →</a></div>
+</div></section>
+
+<section id="certificates"><div class="head"><h2>Certificates</h2><p>Courses and programs I have completed.</p></div>
+<div class="certs">
+<div class="cg"><h3>Programming and Data Science</h3><ul><li>Data Structures<small>CodeChef</small></li><li>Python Programming<small>CodeChef</small></li><li>Python and Pandas<small>Kaggle</small></li><li>Programming in C<small>Infosys Springboard</small></li></ul></div>
+<div class="cg"><h3>Web Development</h3><ul><li>Development and Deployment of Responsive Website<small>ABESIT</small></li><li>HTML, CSS and JavaScript<small>Unstop</small></li></ul></div>
+<div class="cg"><h3>AI and Cybersecurity</h3><ul><li>Introduction to Generative AI<small>Google</small></li><li>AI and Cybersecurity Awareness<small>TCS iON</small></li><li>YUVA AI FOR ALL<small>Certificate</small></li></ul></div>
+<div class="cg"><h3>Professional and Soft Skills</h3><ul><li>Soft Skill Enhancement and Personality Development (Elite)<small>NPTEL</small></li><li>Email Etiquette<small>Infosys Springboard</small></li><li>Entrepreneurship: How to Start an Idea<small>Infosys</small></li></ul></div>
+</div></section>
+
+<section id="achievements"><div class="head"><h2>Achievements</h2><p>My coding record on CodeChef, plus the hackathons and events I took part in.</p></div>
+<div class="cchead"><div><h3>CodeChef</h3><p>Username: ishantgupta162. Daily practice, regular contests and a strong rank.</p></div><a class="btn p" href="https://www.codechef.com/users/ishantgupta162" target="_blank" rel="noopener">Open CodeChef profile</a></div>
+<div class="stats">
+<div class="stat"><b data-p="#" data-n="176">176</b><span><em>Global rank</em>Ranked 176 among CodeChef coders worldwide</span></div>
+<div class="stat"><b data-p="#" data-n="100">100</b><span><em>Country rank</em>Ranked 100 among coders in my country</span></div>
+<div class="stat"><b data-n="50" data-s="+">50+</b><span><em>Day streak</em>Solved problems for 50+ days in a row</span></div>
+<div class="stat"><b data-n="1000" data-s="+">1000+</b><span><em>Questions solved</em>Practice problems across many topics</span></div>
+<div class="stat"><b data-n="10" data-s="+">10+</b><span><em>Contests</em>Contests I took part in on CodeChef</span></div>
+<div class="stat"><b data-n="10" data-s="+">10+</b><span><em>Badges</em>Code Enthusiast badges earned</span></div>
+</div>
+<div class="card"><h3>CodeChef certificates</h3><p>Completed CodeChef courses in two core areas of programming.</p><div class="chips"><span class="chip">Data Structures</span><span class="chip">Python Programming</span></div></div>
+<h3 class="sub-h">Hackathons and events</h3>
+<div class="grid">
+<div class="card ev"><span class="medal">3rd Prize</span><h3>Hacknovate 7.0</h3><small>Digital Trendsetters Club</small><p>Secured third place in this hackathon.</p></div>
+<div class="card ev"><h3>Pitch to Prosper</h3><small>Hackathon event</small><p>Took part in this event and worked on ideas under time pressure.</p></div>
+<div class="card ev"><h3>Build with Bharat 2.0</h3><small>NIT Delhi</small><p>Participated in this on-campus tech event at NIT Delhi.</p></div>
+<div class="card ev"><h3>Web Development Bootcamp</h3><small>YHills</small><p>Joined this bootcamp to strengthen my web development skills.</p></div>
+<div class="card ev"><h3>B10x Master Class</h3><small>Master class</small><p>Attended the master class to learn from industry speakers.</p></div>
+<div class="card ev"><h3>NPTEL Elite</h3><small>Soft Skill Enhancement and Personality Development</small><p>Completed the course and earned the Elite certification.</p></div>
+<div class="card ev"><h3>More hackathons</h3><small>Online and offline</small><p>Participated in multiple hackathons, both online and in person.</p></div>
+<div class="card ev"><h3>LeetCode</h3><small>Problem solving</small><p>I also practise coding problems regularly on LeetCode.</p><a class="go" href="https://leetcode.com/u/Ishant_Gupta_2008/" target="_blank" rel="noopener">LeetCode profile →</a></div>
+</div></section>
+
+<section id="skills"><div class="head"><h2>Technical skills and soft skills</h2><p>The tools I use and the habits that help me work with people.</p></div>
+<div class="two skills">
+<div>
+<div class="sk"><h3>Programming</h3><div class="chips"><span class="chip">C</span><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span></div></div>
+<div class="sk"><h3>Web technologies</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">Responsive design</span></div></div>
+<div class="sk"><h3>Data science and AI</h3><div class="chips"><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">AI fundamentals</span><span class="chip">Machine learning basics</span></div></div>
+<div class="sk"><h3>Core concepts and tools</h3><div class="chips"><span class="chip">Data structures</span><span class="chip">Problem solving</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">MS Office</span></div></div>
+</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr));align-content:start">
+<div class="card"><div class="soft">⏱️</div><h3>Time management</h3><p>I plan my days around classes, coding practice and projects, so work gets finished on time.</p></div>
+<div class="card"><div class="soft">🚀</div><h3>Quick learner</h3><p>I pick up new languages and tools fast by building small projects with them.</p></div>
+<div class="card"><div class="soft">🎤</div><h3>Good speaker</h3><p>I can explain technical ideas clearly and confidently in front of a group.</p></div>
+<div class="card"><div class="soft">👂</div><h3>Good listener</h3><p>I listen carefully before I respond, which helps me understand problems and work well in a team.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<h2>Let's build something together</h2>
+<p>Looking for an internship or entry-level role in AI and Machine Learning. Say hello.</p>
+<div class="btns" style="justify-content:center"><a class="btn p" href="mailto:ishantgupta2323@gmail.com">ishantgupta2323@gmail.com</a><a class="btn" href="https://linkedin.com/in/ishantgupta2008" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Ishantgupta324" target="_blank" rel="noopener">GitHub</a></div>
+<small>© <span id="yr">2026</span> Ishant Gupta · Ghaziabad, India</small>
+</div></footer>
+
+<script>
+(function(){
+var root=document.documentElement,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+try{var t=localStorage.getItem("theme");if(t)root.setAttribute("data-theme",t)}catch(e){}
+document.getElementById("theme").onclick=function(){var cur=root.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:light)").matches?"light":"dark"),n=cur==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}};
+var L=document.getElementById("links");
+document.getElementById("menu").onclick=function(){L.classList.toggle("open")};
+L.onclick=function(){L.classList.remove("open")};
+document.getElementById("yr").textContent=new Date().getFullYear();
+/* typed roles */
+var roles=["AI / ML Engineer in the making","Web developer","Problem solver on CodeChef"],ri=0,ci=0,del=false,el=document.getElementById("typed");
+function type(){var w=roles[ri];if(rm){el.textContent=w;return}
+el.textContent=w.slice(0,ci);
+if(!del&&ci<w.length){ci++;setTimeout(type,70)}else if(!del){del=true;setTimeout(type,1500)}else if(ci>0){ci--;setTimeout(type,35)}else{del=false;ri=(ri+1)%roles.length;setTimeout(type,300)}}
+type();
+/* neural network hero */
+var cv=document.getElementById("net"),cx=cv.getContext("2d"),W,H,P=[],m={x:-999,y:-999};
+function col(n){return getComputedStyle(root).getPropertyValue(n).trim()}
+function size(){var r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+var n=Math.round(Math.min(90,W*H/14000));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35})}
+function draw(){cx.clearRect(0,0,W,H);var a=col("--a"),b=col("--b");
+for(var i=0;i<P.length;i++){var p=P[i];if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+for(var j=i+1;j<P.length;j++){var q=P[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.sqrt(dx*dx+dy*dy);if(d<130){cx.strokeStyle=a;cx.globalAlpha=(1-d/130)*.45;cx.lineWidth=1;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}
+var mx=p.x-m.x,my=p.y-m.y,md=Math.sqrt(mx*mx+my*my);if(md<170){cx.strokeStyle=b;cx.globalAlpha=(1-md/170)*.8;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(m.x,m.y);cx.stroke()}
+cx.globalAlpha=1;cx.fillStyle=md<170?b:a;cx.beginPath();cx.arc(p.x,p.y,md<170?3:2,0,7);cx.fill()}
+if(!rm)requestAnimationFrame(draw)}
+size();draw();addEventListener("resize",function(){size();if(rm)draw()});
+cv.parentNode.addEventListener("pointermove",function(e){var r=cv.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+cv.parentNode.addEventListener("pointerleave",function(){m.x=m.y=-999});
+/* counters */
+function count(e){var n=+e.dataset.n,p=e.dataset.p||"",s=e.dataset.s||"";if(rm){e.textContent=p+n+s;return}var t0=null;
+function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/1200,1);e.textContent=p+Math.round(n*(1-Math.pow(1-k,3)))+s;if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){count(x.target);io.unobserve(x.target)}})},{threshold:.5});
+document.querySelectorAll("[data-n]").forEach(function(e){io.observe(e)});
+/* active nav link */
+var links=[].slice.call(L.querySelectorAll("a")),secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+var so=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){var i=secs.indexOf(x.target);links.forEach(function(a,k){a.classList.toggle("on",k===i)})}})},{rootMargin:"-40% 0px -55% 0px"});
+secs.forEach(function(s){so.observe(s)});
+})();
+</script>
+</body>
+</html>
